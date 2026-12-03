@@ -336,7 +336,7 @@ For best compatibility:
 
 Basic note synchronization works reliably.
 
-# 🪶 Lightweight by Design
+# 🕊️ Lightweight by Design
 
 Pineapple Cloud is intentionally engineered for low-resource systems.
 
@@ -434,14 +434,15 @@ git push origin feature/amazing-feature
 
 # ⭐ Support the Project
 
-If Pineapple Cloud helped you reclaim ownership of your Apple data:
+If you use Pineapple Cloud, consider sponsoring its maintenance and development.
+Sponsorship helps fund compatibility testing across Apple devices, clearer setup
+and backup guides, and continued maintenance of the Docker stack.
 
-- ⭐ Star the repository
-- 🍴 Fork the project
-- 🧠 Share it with the self-hosted community
-- 🛠️ Contribute improvements
+- [💰 Become a sponsor](https://github.com/sponsors/jaganganesh)
+- [⭐ Star the repository](https://github.com/jaganganesh/pineapple-cloud)
+- [🛠️ Report an issue or contribute](https://github.com/jaganganesh/pineapple-cloud/issues)
 
-Helping others discover the project makes a huge difference.
+_Sponsorship is optional; the project remains open source._
 
 # ⚖️ License
 
